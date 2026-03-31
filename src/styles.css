@@ -1,17 +1,33 @@
 @import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Bangers&display=swap');
-/* @import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap'); */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    /* font-family: Arial, sans-serif; */
     }
 
 body {
     background: #000;
     color: #fff;
     }
+    /* Popup */
+.popup-container{
+    z-index: 1;
+    /* margin-right: 200px; */
+}
+.popup-button img{
+    width: 50px;
+    height: auto;    
+}
+.popup-button {
+    margin-top: 100px;
+    position: fixed;
+    right: 0;
+    border-radius: 100%;
+    cursor:pointer;
+    transition:0.3s;
+}
+
 
     /* Navbar */
 .navbar {
@@ -24,8 +40,7 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(5px);
     -webkit-backdrop-filter: blur(5px);
-    /* border: 1px solid rgba(234, 1, 1, 0.971); */
-    }
+}
 
 .navbar h2 {
     margin-left: 20px;

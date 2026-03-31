@@ -7,10 +7,7 @@ toggle.addEventListener("click", () => {
 });
 
 
-
-
-
-
-
-
-
+const peido = new Audio('./src/mp3.mp3');
+function fart(){
+    peido.play();
+}
